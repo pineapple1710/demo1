@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171b1a">
+  <title>PHENIKAA CHECK — The Scholarship Case</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game">
+    <section id="start-screen" class="screen start-screen">
+      <div class="start-art">
+        <div class="start-window"></div><div class="start-desk"></div>
+        <div class="start-lamp"></div><div class="start-character"><i></i></div>
+        <div class="rain rain-one"></div><div class="rain rain-two"></div>
+      </div>
+      <div class="start-copy">
+        <p class="eyebrow">PHENIKAA UNIVERSITY · AN INTERACTIVE MYSTERY</p>
+        <h1>THE<br><em>SCHOLARSHIP</em><br>CASE<span>.</span></h1>
+        <p class="start-lead">Một lời hứa. Một khoản phí. Và một người bạn đột nhiên biến mất khỏi cuộc trò chuyện.</p>
+        <div class="start-meta"><span>HỒ SƠ 001</span><span>5 CHƯƠNG · 1 SỰ THẬT</span></div>
+        <button id="begin" class="action-button">MỞ HỒ SƠ <b>↗</b></button>
+        <button id="continue-game" class="action-button hidden">
+  TIẾP TỤC HỒ SƠ <b>→</b>
+</button>
+        <p class="microcopy">Dùng chuột để khám phá · Nhấn vào đồ vật có dấu chấm sáng</p>
+      </div>
+    </section>
+
+<!-- MÀN HÌNH GIỚI THIỆU TRƯỚC KHI VÀO GAME -->
+<section id="briefing-screen" class="screen briefing-screen hidden">
+
+  <div class="briefing-shell">
+
+    <div class="briefing-topline">
+      <span>PHENIKAA CHECK / HỒ SƠ 001</span>
+      <span>HỒ SƠ ĐIỀU TRA</span>
+    </div>
+
+    <div class="briefing-heading">
+      <p class="eyebrow">MỌI CHUYỆN BẮT ĐẦU TỪ MỘT TIN NHẮN</p>
+
+      <h1>TRƯỚC KHI<br><em>ĐIỀU TRA</em></h1>
+
+      <p class="briefing-intro">
+        Một lời mời học bổng tưởng chừng là cơ hội tốt.
+        Nhưng phía sau nó lại xuất hiện những dấu hiệu bất thường.
+        Bạn sẽ vào vai Minh, lần theo những gì An để lại
+        và tìm hiểu chuyện gì thực sự đã xảy ra.
+      </p>
+    </div>
+
+    <div class="briefing-grid">
+
+      <!-- CÂU CHUYỆN -->
+      <article class="briefing-story">
+        <span class="briefing-number">01 / CÂU CHUYỆN</span>
+
+        <h2>An đã gặp chuyện gì?</h2>
+
+        <p>
+          An là một sinh viên đang tìm kiếm cơ hội học bổng.
+          Một ngày, An nhận được tin nhắn thông báo mình có
+          cơ hội nhận học bổng toàn phần.
+        </p>
+
+        <p>
+          Người gửi hướng dẫn An đăng ký qua một đường link riêng.
+          Sau đó, họ yêu cầu ảnh thẻ sinh viên và một khoản phí
+          để xác nhận, giữ suất học bổng.
+        </p>
+
+        <p>
+          Cảm thấy có điều gì đó không ổn, An đã gửi tin nhắn
+          cho Minh cùng một số ảnh chụp màn hình.
+          Nhưng sau đó, An đột nhiên mất liên lạc.
+        </p>
+
+        <div class="briefing-emphasis">
+          "Nếu đây thực sự là một cơ hội học bổng,
+          tại sao mọi thứ lại đáng ngờ đến vậy?"
+        </div>
+      </article>
+
+      <!-- NHÂN VẬT -->
+      <article class="briefing-role">
+        <span class="briefing-number">02 / NHÂN VẬT CỦA BẠN</span>
+
+        <div class="briefing-character">
+          <div class="briefing-avatar">M</div>
+
+          <div>
+            <b>MINH</b>
+            <small>Sinh viên · Bạn của An</small>
+          </div>
+        </div>
+
+        <p>
+          Bạn sẽ vào vai Minh – người nhận được lời cầu cứu
+          từ An và quyết định tự mình tìm hiểu sự việc.
+        </p>
+
+        <p>
+          Minh không biết ai đứng sau lời mời học bổng.
+          Cậu chỉ có những tin nhắn, hình ảnh và một số
+          dấu vết chưa được giải thích.
+        </p>
+
+        <p>
+          Mỗi quyết định của bạn sẽ giúp mở ra một phần
+          sự thật của vụ việc.
+        </p>
+      </article>
+
+    </div>
+
+    <!-- MỤC TIÊU VÀ CÁCH CHƠI -->
+    <div class="briefing-bottom">
+
+      <article class="briefing-how">
+        <span class="briefing-number">03 / NHIỆM VỤ CỦA BẠN</span>
+
+        <h2>Bạn cần làm gì?</h2>
+
+        <div class="how-grid">
+
+          <div>
+            <b>01</b>
+            <strong>Khám phá</strong>
+            <p>Tìm kiếm các đồ vật và dấu vết trong từng địa điểm.</p>
+          </div>
+
+          <div>
+            <b>02</b>
+            <strong>Thu thập</strong>
+            <p>Lưu lại những tin nhắn, hình ảnh và vật chứng quan trọng.</p>
+          </div>
+
+          <div>
+            <b>03</b>
+            <strong>Suy luận</strong>
+            <p>Đối chiếu các thông tin để tìm ra điểm bất thường.</p>
+          </div>
+
+          <div>
+            <b>04</b>
+            <strong>Giải mã</strong>
+            <p>Hoàn thành thử thách để mở khóa chương tiếp theo.</p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- FIVE CHECK -->
+      <article class="briefing-checks">
+        <span class="briefing-number">04 / HÀNH TRÌNH FIVE CHECK</span>
+
+        <h2>Năm bước điều tra</h2>
+
+        <ol>
+          <li>
+            <b>CHECK NGUỒN</b>
+            <span>Tin nhắn đến từ đâu?</span>
+          </li>
+
+          <li>
+            <b>CHECK TÀI KHOẢN</b>
+            <span>Ai đang đứng sau lời mời?</span>
+          </li>
+
+          <li>
+            <b>CHECK NỘI DUNG</b>
+            <span>Lời hứa học bổng có đáng tin?</span>
+          </li>
+
+          <li>
+            <b>CHECK BẰNG CHỨNG</b>
+            <span>Các dấu vết có khớp với nhau?</span>
+          </li>
+
+          <li>
+            <b>CHECK HÀNH ĐỘNG</b>
+            <span>Đâu là cách xử lý an toàn?</span>
+          </li>
+        </ol>
+      </article>
+
+    </div>
+
+    <!-- HƯỚNG DẪN ĐIỀU KHIỂN -->
+    <div class="briefing-controls">
+      <span class="briefing-number">05 / ĐIỀU KHIỂN</span>
+
+      <div class="control-items">
+        <span><b>W A S D</b> Di chuyển</span>
+        <span><b>↑ ↓ ← →</b> Di chuyển</span>
+        <span><b>E</b> Tương tác</span>
+      </div>
+    </div>
+
+    <!-- NÚT BẮT ĐẦU -->
+    <div class="briefing-footer">
+
+      <button id="back-to-cover" class="back-button">
+        ← QUAY LẠI
+      </button>
+
+      <p>
+        Hãy kiểm tra trước khi tin.
+        Đừng bỏ qua bất kỳ dấu vết nào.
+      </p>
+
+      <button id="enter-game" class="action-button">
+        BẮT ĐẦU VỚI MINH →
+      </button>
+
+    </div>
+
+  </div>
+</section>
+
+    <section id="game-screen" class="screen hidden">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Phenikaa Check">P<span>/</span>CHECK</a>
+        <div class="chapter-progress"><span id="chapter-kicker">CHƯƠNG 01 / 05</span><div class="progress-line"><i id="progress-line"></i></div></div>
+       <div class="top-actions">
+  <button id="journal-open" class="icon-button" title="Sổ tay">SỔ TAY <b>↗</b></button>
+  <button id="evidence-open" class="icon-button" title="Vật chứng">VẬT CHỨNG <b id="evidence-count">0</b></button>
+  <button id="sound-toggle" class="sound-button" title="Bật/tắt âm thanh">♫</button>
+  <button id="pause-btn" class="icon-button" title="Tạm dừng">Ⅱ TẠM DỪNG</button>
+</div>
+      </header>
+
+      <div class="game-grid">
+        <section class="world-column">
+          <div class="scene-caption"><span class="live-dot"></span><span id="scene-place">PHÒNG MINH · 21:16</span><span id="scene-weather">MƯA NHẸ NGOÀI CỬA SỔ</span></div>
+          <div id="scene" class="scene scene-bedroom" aria-label="Không gian điều tra">
+            <div class="scene-backdrop"></div>
+            <div class="window"><div class="window-glow"></div><div class="window-cross"></div><div class="window-rain"></div></div>
+            <div class="wall-poster"><small>PHENIKAA</small><b>THINK<br>BEYOND.</b></div>
+            <div class="shelf"><i></i><i></i><i></i><i></i></div>
+            <div class="desk"><div class="desk-top"></div><div class="desk-leg"></div><div class="desk-leg second"></div><div class="monitor"><div class="monitor-screen"></div></div></div>
+            <div class="chair"></div><div class="plant"><i></i><b></b></div><div class="floor"></div>
+            <div id="hotspots" class="hotspots"></div>
+            <div class="scene-vignette"></div>
+            <div class="scene-hint"><span class="hint-key">CLICK</span> vào đồ vật để kiểm tra</div>
+          </div>
+          <div class="scene-footer"><span id="scene-description">Căn phòng vẫn còn nguyên, chỉ có điện thoại của An sáng lên trên bàn.</span><span id="found-label">0 / 3 DẤU VẾT</span></div>
+        </section>
+
+        <aside class="story-column">
+          <div class="chapter-heading"><span id="chapter-tag">FIVE CHECK / 01</span><h2 id="chapter-title">Tin nhắn cuối cùng</h2><p id="chapter-subtitle">CHECK NGUỒN</p></div>
+          <div class="story-rule"></div>
+          <div class="narrative" id="narrative">Minh nhận được tin nhắn cầu cứu từ An. Cậu mở điện thoại, cố ghép lại những gì đã xảy ra.</div>
+          <div class="character-line"><div class="portrait portrait-minh">M</div><div><b id="speaker">MINH</b><p id="thought">“Mình nên bắt đầu từ chiếc điện thoại.”</p></div></div>
+          <div class="task-note"><span class="tiny-label">VIỆC CẦN LÀM</span><p id="task-text">Tìm ba dấu vết trong căn phòng.</p></div>
+          <div class="chapter-clues" id="chapter-clues"></div>
+          <button id="case-map" class="text-link">XEM LẠI 5 CHƯƠNG <span>→</span></button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="ending-screen" class="screen ending-screen hidden">
+      <div class="ending-paper">
+        <p class="eyebrow">PHENIKAA CHECK · CASE FILE 001</p>
+        <p class="end-stamp">CASE<br>CLOSED</p>
+        <h1>ĐIỀU QUAN TRỌNG<br>KHÔNG PHẢI LÀ<br><em>BẠN TIN AI.</em></h1>
+        <p class="ending-copy" id="ending-copy"></p>
+        <div id="ending-summary" class="ending-summary"></div>
+        <button id="play-again" class="action-button">ĐIỀU TRA LẠI <b>↗</b></button>
+      </div>
+    </section>
+
+    <div id="modal-backdrop" class="modal-backdrop hidden">
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button id="modal-close" class="modal-close" aria-label="Đóng">×</button>
+        <p id="modal-kicker" class="eyebrow">VẬT CHỨNG</p>
+        <h2 id="modal-title">Chiếc điện thoại</h2>
+        <div id="modal-body" class="modal-body"></div>
+        <div id="modal-actions" class="modal-actions"></div>
+      </section>
+    </div>
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+<!-- BẢNG TẠM DỪNG GAME -->
+<div id="pause-modal" class="pause-overlay hidden">
+  <div class="pause-card">
+    <div class="modal-top">HỒ SƠ ĐANG ĐIỀU TRA</div>
+
+    <div class="pause-icon">Ⅱ</div>
+
+    <h2>Tạm dừng một chút?</h2>
+
+    <p>
+      Vụ việc vẫn còn những dấu vết chưa được làm rõ.
+      Bạn muốn tiếp tục hay kết thúc phiên điều tra?
+    </p>
+
+    <button id="resume-game" class="primary-btn">
+      TIẾP TỤC ĐIỀU TRA
+    </button>
+
+    <button id="save-and-exit" class="secondary-btn">
+      LƯU VÀ QUAY VỀ
+    </button>
+
+    <button id="stop-game" class="stop-btn">
+      DỪNG HẲN
+    </button>
+  </div>
+</div>
+
+<!-- XÁC NHẬN DỪNG GAME -->
+<div id="stop-confirm-modal" class="pause-overlay hidden">
+  <div class="pause-card">
+    <h2>Kết thúc cuộc điều tra?</h2>
+
+    <p>
+      Tiến trình hiện tại sẽ được lưu lại.
+      Bạn có thể tiếp tục hồ sơ vào lần sau.
+    </p>
+
+    <button id="confirm-stop" class="primary-btn">
+      XÁC NHẬN DỪNG
+    </button>
+
+    <button id="cancel-stop" class="secondary-btn">
+      QUAY LẠI GAME
+    </button>
+  </div>
+</div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
